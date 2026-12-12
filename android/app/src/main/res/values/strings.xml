@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tower Hats</string>
+    <string name="title">TOWER HATS</string>
+    <string name="splash_subtitle">A HAT FOR EVERY FRIEND</string>
+    <string name="loading">LOADING</string>
+    <string name="menu_tagline">DROP A HAT ON EVERY FRIEND</string>
+    <string name="menu_empty">YOUR FIRST TOWER IS WAITING</string>
+    <string name="play">PLAY</string>
+    <string name="how_to_play">HOW TO PLAY</string>
+    <string name="play_again">PLAY AGAIN</string>
+    <string name="menu">MENU</string>
+    <string name="help">HELP</string>
+    <string name="resume">RESUME</string>
+    <string name="close">CLOSE</string>
+    <string name="big_helper">BIG HELPER</string>
+    <string name="state_on">ON</string>
+    <string name="state_off">OFF</string>
+    <string name="stat_towers">TOWERS</string>
+    <string name="stat_friends">FRIENDS</string>
+    <string name="stat_floors">FLOORS</string>
+    <string name="stat_helps">HELPS</string>
+    <string name="stat_best">BEST</string>
+    <string name="game_hint">DRAG A HAT TO ITS SHAPE</string>
+    <string name="pause_title">TAKE A BREAK</string>
+    <string name="pause_body">THE TOWER WAITS FOR YOU</string>
+    <string name="result_title">TOWER DONE</string>
+    <string name="result_subtitle">EVERY FRIEND IS WAVING</string>
+    <string name="next_tower">NEXT TOWER %1$d FLOORS</string>
+    <string name="progress_state">%1$d of %2$d hats placed</string>
+    <string name="floor_empty">Empty window</string>
+    <string name="floor_filled">Hat placed</string>
+    <string name="cd_menu">Back to the menu</string>
+    <string name="cd_pause">Pause the tower</string>
+    <string name="cd_logo">Tower Hats badge</string>
+    <string name="cd_hat_cone">Cone hat</string>
+    <string name="cd_hat_dome">Round dome hat</string>
+    <string name="cd_hat_brim">Wide brim hat</string>
+    <string name="cd_friend">%1$s is waiting for a hat</string>
+    <string name="friend_pip">Pip</string>
+    <string name="friend_bramble">Bramble</string>
+    <string name="friend_mo">Mo</string>
+    <string name="friend_juno">Juno</string>
+    <string name="friend_tassel">Tassel</string>
+</resources>
